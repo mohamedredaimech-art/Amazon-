@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعنا - متجر إلكتروني مثل Amazon</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- شريط التنقل العلوي -->
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <a href="index.html"><img src="logo.png" alt="موقعنا"></a>
+            </div>
+            
+            <div class="nav-address">
+                <div class="add-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="add-details">
+                    <p>توصيل إلى</p>
+                    <h4>المملكة العربية السعودية</h4>
+                </div>
+            </div>
+            
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>كل الأقسام</option>
+                    <option>الإلكترونيات</option>
+                    <option>الملابس</option>
+                    <option>المنزل</option>
+                </select>
+                <input type="text" placeholder="ابحث في موقعنا" class="search-input">
+                <button class="search-icon">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            
+            <div class="nav-signin">
+                <p><span>مرحباً، تسجيل الدخول</span></p>
+                <h4>الحساب والقوائم <i class="fas fa-caret-down"></i></h4>
+            </div>
+            
+            <div class="nav-return">
+                <p><span>عائدات</span></p>
+                <h4>وطلبات</h4>
+            </div>
+            
+            <div class="nav-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+                <h4>السلة</h4>
+            </div>
+        </div>
+        
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fas fa-bars"></i>
+                <span>كل الأقسام</span>
+            </div>
+            <div class="panel-options">
+                <span>عروض اليوم</span>
+                <span>خدمة العملاء</span>
+                <span>القوائم</span>
+                <span>هدايا</span>
+                <span>تسوق</span>
+            </div>
+            <div class="panel-deals">
+                <span>عروض خاصة</span>
+            </div>
+        </div>
+    </header>
+    
+    <!-- قسم الهيرو -->
+    <div class="hero-section">
+        <div class="hero-slider">
+            <img src="hero.jpg" alt="عروض خاصة">
+            <button class="slider-prev"><i class="fas fa-chevron-right"></i></button>
+            <button class="slider-next"><i class="fas fa-chevron-left"></i></button>
+        </div>
+    </div>
+    
+    <!-- قسم المنتجات -->
+    <div class="shop-section">
+        <div class="box">
+            <div class="box-content">
+                <h2>أجهزة إلكترونية</h2>
+                <div class="box-img" style="background-image: url('electronics.jpg');"></div>
+                <a href="#">عرض الكل</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+                <h2>الصحة والمنزل</h2>
+                <div class="box-img" style="background-image: url('health.jpg');"></div>
+                <a href="#">عرض الكل</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+                <h2>ألعاب الأطفال</h2>
+                <div class="box-img" style="background-image: url('toys.jpg');"></div>
+                <a href="#">عرض الكل</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+                <h2>الموضة</h2>
+                <div class="box-img" style="background-image: url('fashion.jpg');"></div>
+                <a href="#">عرض الكل</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- قسم المنتجات المميزة -->
+    <div class="featured-products">
+        <h2>منتجات مميزة</h2>
+        <div class="product-container">
+            <!-- سيتم إضافة المنتجات ديناميكيًا بواسطة JavaScript -->
+        </div>
+    </div>
+    
+    <!-- تذييل الصفحة -->
+    <footer>
+        <div class="footer-top">
+            <a href="#">العودة إلى الأعلى</a>
+        </div>
+        
+        <div class="footer-middle">
+            <ul>
+                <h3>تعرف علينا</h3>
+                <li><a href="#">حول موقعنا</a></li>
+                <li><a href="#">وظائف</a></li>
+                <li><a href="#">مدونة</a></li>
+            </ul>
+            <ul>
+                <h3>ربح معنا</h3>
+                <li><a href="#">بيع المنتجات</a></li>
+                <li><a href="#">التسويق بالعمولة</a></li>
+            </ul>
+            <ul>
+                <h3>طرق الدفع</h3>
+                <li><a href="#">بطاقات الائتمان</a></li>
+                <li><a href="#">الدفع عند الاستلام</a></li>
+            </ul>
+            <ul>
+                <h3>مساعدتنا</h3>
+                <li><a href="#">حسابي</a></li>
+                <li><a href="#">تتبع الطلب</a></li>
+                <li><a href="#">مساعدة</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="logo">
+                <img src="logo.png" alt="موقعنا">
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 موقعنا. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
